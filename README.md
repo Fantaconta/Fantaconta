@@ -38,7 +38,9 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 ---
 
 ## Tools I use
-
+<p align="center">
+  <img src="raw=true" alt="{{Tools}} banner" width="100%">
+</p>
 - **AI engineering:** LLM APIs, RAG, vector databases, prompt engineering
 - **AI & automation engineering:** n8n, Zapier, Power Automate, workflow automation
 - **Machine learning:** Scikit-learn, PyTorch
