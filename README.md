@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.svg" alt="{{YOUR NAME}} banner" width="100%">
+  <img src="https://github.com/Fantaconta/Fantaconta/blob/main/computer%20vision,%20large%20language%20models,%20feature%20engineering,%20model%20deployment,%20and%20TensorFlow.PNG?raw=true" alt="{{YOUR NAME}} banner" width="100%">
 </p>
 
 <p align="center">
