@@ -39,12 +39,13 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 
 ## Tools I use
 
-- **Machine learning:** {{e.g., scikit-learn, PyTorch}}
-- **Data & analytics:** {{e.g., pandas, NumPy, SQL, Power BI, Tableau}}
-- **Engineering & design:** {{e.g., AutoCAD, HEC-RAS, Civil 3D, if you use them}}
-- **Languages & tools:** {{e.g., Python, R, Git}}
-- **AI engineering:** {{e.g., LLM APIs, RAG, vector databases, prompt engineering}}
-- **AI & automation engineering:** {{e.g., n8n, Zapier, Power Automate, workflow automation}}
+- **AI engineering:** LLM APIs, RAG, vector databases, prompt engineering
+- **AI & automation engineering:** n8n, Zapier, Power Automate, workflow automation
+- **Machine learning:** Scikit-learn, PyTorch
+- **Data & analytics:** Pandas, NumPy, SQL, Power BI, Tableau
+- **Engineering & design:** AutoCAD, Ansys 3D, 
+- **Languages & tools:** Python, R, Git
+
 
 ---
 
@@ -54,6 +55,7 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 </p>
 
 <p align="center">
-  Open to roles in {{ROLE AREAS, e.g., infrastructure data, civil/structural engineering, ML engineering}}, in Canada and abroad.
-  <a href="https://www.linkedin.com/in/{{LINKEDIN_HANDLE}}">Connect with me on LinkedIn</a>.
+  I am open to roles in AI/ML Engineering, AI Automation and Data Science in Canada and abroad.
+<p align="center">
+  <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">Connect with me on LinkedIn</a>.
 </p>
