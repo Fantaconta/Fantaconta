@@ -3,10 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="{{https://fantaconta.github.io/majorprojects.github.io/}}">Portfolio</a> ·
+  <a href="https://fantaconta.github.io/majorprojects.github.io/">Portfolio</a> ·
   <a href="{{CV_URL}}">CV</a> ·
   <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">LinkedIn</a> ·
-  <a href="mailto:{{fantaconta1@gmail.com}}">Email</a> ·
+  <a href="mailto:fantaconta1@gmail.com">Email</a> ·
   <a href="{{CERTIFICATES_URL}}">Certificates</a>
 </p>
 
