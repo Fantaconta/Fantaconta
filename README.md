@@ -53,7 +53,7 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 ---
 
 <p align="center">
-  I am open to roles in AI/ML Engineering, AI Automation and Data Science in Canada and abroad.
+  I am open to roles in AI/ML Engineering, AI Automation and Data Science in Canada & abroad.
 <br>
   <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">Connect with me on LinkedIn</a>.
 </p>
