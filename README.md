@@ -5,8 +5,8 @@
 <p align="center">
   <a href="{{PORTFOLIO_URL}}">Portfolio</a> ·
   <a href="{{CV_URL}}">CV</a> ·
-  <a href="https://www.linkedin.com/in/{{LINKEDIN_HANDLE}}">LinkedIn</a> ·
-  <a href="mailto:{{EMAIL}}">Email</a> ·
+  <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">LinkedIn</a> ·
+  <a href="mailto:{{fantaconta1@gmail.com}}">Email</a> ·
   <a href="{{CERTIFICATES_URL}}">Certificates</a>
 </p>
 
