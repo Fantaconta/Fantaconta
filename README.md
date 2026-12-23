@@ -12,9 +12,12 @@
 
 ---
 
-I'm a civil engineer turned data scientist. I trained in civil engineering at KNUST (BSc, 2015) and HKUST (MPhil, 2020), then spent several years on roads and bridge projects in The Gambia, including Project Engineer work at the National Roads Authority. I now work at the intersection of infrastructure and data, and I'm currently based in Winnipeg, Manitoba.
+Engineers build the structures that move a country forward. I now build the intelligence that helps them run better.
 
-I care most about results that hold up in the field. For a dashboard, I ask how much time it saves the people using it. For a model, I ask which cases it gets wrong and why.
+My career began in civil engineering. As a Project Engineer with The Gambia's National Roads Authority, I worked on road projects, including the Trans-Gambia Bridge. That work showed me how much a project depends on the data behind each decision, and it led me into data science and machine learning. I earned a BSc in Civil Engineering from KNUST in Ghana and an MPhil in Civil Engineering from HKUST in Hong Kong. My interest in data grew during six years as a research assistant at HKUST, where I worked with large-scale laboratory data and saw how much insight it held.
+
+My current focus is AI/ML engineering and automation. I have built projects in deep learning, computer vision, and natural language processing, primarily using Python and PyTorch. I also build automation that replaces repetitive, error-prone manual steps with dependable pipelines. I'm drawn most to problems where rigorous engineering meets noisy real-world data, including healthcare, and I've built projects across several disciplines. Every project teaches me something new, and that is the part of the work I enjoy most. I'm currently based in Canada. Whether you have a model to deploy, a dataset to make sense of, or a workflow to automate, I'd be glad to hear from you. Let’s connect!
+
 
 ---
 
