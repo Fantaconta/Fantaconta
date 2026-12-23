@@ -41,23 +41,19 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 <p align="center">
   <img src="https://github.com/Fantaconta/Fantaconta/blob/main/fanta2.png?raw=true" alt="{{Tools}} banner" width="100%">
 </p>
+
 - **AI engineering:** LLM APIs, RAG, vector databases, prompt engineering
 - **AI & automation engineering:** n8n, Zapier, Power Automate, workflow automation
 - **Machine learning:** Scikit-learn, PyTorch
+- **MLOps:** Git, MLflow, CI/CD, Docker
 - **Data & analytics:** Pandas, NumPy, SQL, Power BI, Tableau
 - **Engineering & design:** AutoCAD, Ansys 3D, 
 - **Languages & tools:** Python, R, Git
 
-
 ---
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username={{GITHUB_USERNAME}}&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="160">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username={{GITHUB_USERNAME}}&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="160">
-</p>
-
-<p align="center">
   I am open to roles in AI/ML Engineering, AI Automation and Data Science in Canada and abroad.
-<p align="center">
+<br>
   <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">Connect with me on LinkedIn</a>.
 </p>
