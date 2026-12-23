@@ -47,7 +47,7 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 - **Machine learning:** Scikit-learn, PyTorch
 - **MLOps:** Git, MLflow, CI/CD, Docker
 - **Data & analytics:** Pandas, NumPy, SQL, Power BI, Tableau
-- **Engineering & design:** AutoCAD, Ansys 3D, 
+- **Engineering & design:** AutoCAD, Ansys, Civil 3D, 
 - **Languages & tools:** Python, R, Git
 
 ---
