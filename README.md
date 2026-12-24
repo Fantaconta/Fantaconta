@@ -31,7 +31,7 @@ Predicting hotel booking cancellations with machine learning (Random Forest, 89%
 
 **Hospital-Readmission Analysis** - *XGBoost, FastAPI, Streamlit, healthcare*
 <br>
-A prototype that predicts a diabetic patient's risk of 30-day hospital readmission using an XGBoost model. It includes a Streamlit web form and a FastAPI service that flags patients who may need follow-up, demonstrated with synthetic data.[Explore the Project!]({{PROJECT_2_URL}})
+A prototype that predicts a diabetic patient's risk of 30-day hospital readmission using an XGBoost model. It includes a Streamlit web form and a FastAPI service that flags patients who may need follow-up, demonstrated with synthetic data. [Explore the Project!]({{PROJECT_2_URL}})
  
 **AI Meeting Summarizer** - *PosgreSQL, FastAPI, Streamlit, LLM Evaluation*
 <br>
