@@ -8,6 +8,7 @@
   <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">LinkedIn</a> ·
   <a href="mailto:fantaconta1@gmail.com">Email</a> ·
   <a href="{{CERTIFICATES_URL}}">Certificates</a>
+  <a href="{{CERTIFICATES_URL}}">Education</a>
 </p>
 
 ---
@@ -47,7 +48,7 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 - **Machine learning:** Scikit-learn, PyTorch
 - **MLOps:** Git, MLflow, CI/CD, Docker
 - **Data & analytics:** Pandas, NumPy, SQL, Power BI, Tableau
-- **Engineering & design:** AutoCAD, Ansys, Civil 3D, 
+- **Engineering & design:** AutoCAD, Ansys, Civil 3D
 - **Languages & tools:** Python, R, Git
 
 ---
