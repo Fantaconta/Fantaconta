@@ -26,8 +26,7 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 
 **Hotel Cancellation Analysis** - *Machine-Learning, randonforest, data-analysis*
 <br>
-Predicting hotel booking cancellations with machine learning (Random Forest, 89% test accuracy), with a Streamlit app and a FastAPI service.
-[Discover more!](https://github.com/Fantaconta/Hotel-Haven-Booking-Analysis)
+Hotel cancellations cost revenue and disrupt planning. This project uses machine learning to flag high-risk bookings before guests cancel. Lead time, special requests and booking channel are the strongest warning signs. Explore the results through a Streamlit app or a FastAPI service. [Discover more!](https://github.com/Fantaconta/Hotel-Haven-Booking-Analysis)
 
 **Hospital-Readmission Analysis** - *XGBoost, FastAPI, Streamlit, healthcare*
 <br>
