@@ -38,6 +38,11 @@ AI Meeting Summarizer turns meeting recordings or transcripts into a clear brief
 [View the Analysis!](https://github.com/Fantaconta/AI-Meeting-Summarizer)
 
 ---
+## More projects
+
+Explore my growing collection of projects, experiments, and innovative solutions. [Dive into my repository!](https://github.com/Fantaconta?tab=repositories)
+
+---
 
 ## Tools I use
 <p align="center">
