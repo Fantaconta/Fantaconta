@@ -36,7 +36,7 @@ A prototype that predicts a diabetic patient's risk of 30-day hospital readmissi
 **AI Meeting Summarizer** - *PosgreSQL, FastAPI, Streamlit, LLM Evaluation*
 <br>
 AI Meeting Summarizer turns meeting recordings or transcripts into a clear brief with a summary, decisions and action items with owners. Built with Python, FastAPI, Groq (Whisper and Llama) and PostgreSQL, with a web app and a Streamlit app.
-[View the Analysis!]({{PROJECT_3_URL}})
+[View the Analysis!](https://github.com/Fantaconta/AI-Meeting-Summarizer)
 
 ---
 
