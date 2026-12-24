@@ -24,17 +24,16 @@ My current focus is AI/ML engineering and automation. I have built projects in d
 
 ## Featured projects
 
-**{{PROJECT 1 NAME}}** · {{STACK}}
-{{One or two sentences: the problem, what you built, and the measurable result.}}
-[Read more →]({{PROJECT_1_URL}})
+**Hotel Cancellation Analysis** · Machine-Learning, randonforest, data-analysis
+Predicting hotel booking cancellations with machine learning (Random Forest, 89% test accuracy), with a Streamlit app and a FastAPI service.
+[Discover more →]({{PROJECT_1_URL}})
 
-**{{PROJECT 2 NAME}}** · {{STACK}}
-{{One or two sentences: the problem, what you built, and the measurable result.}}
-[Read more →]({{PROJECT_2_URL}})
-
-**{{PROJECT 3 NAME}}** · {{STACK}}
-{{One or two sentences: the problem, what you built, and the measurable result.}}
-[Read more →]({{PROJECT_3_URL}})
+**Hospital-Readmission Analysis** · XGBoost, FastAPI, Streamlit, healthcare
+A prototype that predicts a diabetic patient's risk of 30-day hospital readmission using an XGBoost model. It includes a Streamlit web form and a FastAPI service that flags patients who may need follow-up, demonstrated with synthetic data.[Explore the Project →]({{PROJECT_2_URL}})
+ 
+**AI Meeting Summarizer** · PosgreSQL, FastAPI, Streamlit, LLM Evaluation
+AI Meeting Summarizer turns meeting recordings or transcripts into a clear brief with a summary, decisions and action items with owners. Built with Python, FastAPI, Groq (Whisper and Llama) and PostgreSQL, with a web app and a Streamlit app.
+[View the Analysis →]({{PROJECT_3_URL}})
 
 ---
 
