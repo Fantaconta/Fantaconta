@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/fanta-conta/{{LINKEDIN_HANDLE}}">LinkedIn</a> ·
   <a href="mailto:fantaconta1@gmail.com">Email</a> ·
   <a href="{{CERTIFICATES_URL}}">Certificates</a> ·
-  <a href="https://raw.githubusercontent.com/Fantaconta/Fantaconta/main/WES%20Evaluation%20badge.pdf">Education</a>
+  <a href="WES Evaluation badge.pdf">Education</a>
 </p>
 
 ---
